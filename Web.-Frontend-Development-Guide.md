@@ -34,3 +34,17 @@ $env:FIREBASE_API_KEY = "your-firebase-web-api-key"
 # ... other Firebase env vars
 npm install
 npm run start
+
+
+#Project Structure
+
+src/app/core/ - Core services, guards, interceptors
+src/app/features/ - Feature modules
+src/app/shared/ - Shared components
+src/app/store/ - State management (NgRx)
+Key Features
+
+Kiosk mode with Wake Lock
+PWA support
+Camera integration
+Location tracking

@@ -21,3 +21,4 @@ ShiftWork is a full-stack workforce management application for time tracking and
 - 📱 [Mobile Development](Mobile-Development)
 - 🌐 [Web Development](Web-Development)
 - 🤖 [Agent & MCP Guide](Agent-Guide)
+-  [Additional Info] (More-Info)
